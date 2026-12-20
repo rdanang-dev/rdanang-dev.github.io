@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="bgv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e6f4f1"/>
+    </linearGradient>
+    <linearGradient id="headv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgv)"/>
+
+  <!-- App frame -->
+  <rect x="48" y="42" width="1504" height="816" rx="20" fill="#ffffff" stroke="#dbe4e0" filter="url(#soft)"/>
+
+  <!-- Sidebar -->
+  <rect x="48" y="42" width="232" height="816" rx="20" fill="#0b3b36"/>
+  <rect x="48" y="42" width="232" height="96" rx="20" fill="url(#headv)"/>
+  <circle cx="88" cy="88" r="20" fill="#ffffff" opacity="0.18"/>
+  <path d="M78 92 L98 84 M78 84 L98 92" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <text x="122" y="86" font-size="22" font-weight="800" fill="#ffffff">Volvox</text>
+  <text x="122" y="108" font-size="12" fill="#ccfbf1">Travel operations</text>
+
+  <g font-size="14" font-weight="600">
+    <rect x="64" y="164" width="200" height="38" rx="10" fill="#115e59"/>
+    <circle cx="88" cy="183" r="5" fill="#5eead4"/><text x="104" y="188" fill="#ffffff">Overview</text>
+    <circle cx="88" cy="229" r="5" fill="#64748b"/><text x="104" y="234" fill="#cbd5e1">Flights</text>
+    <circle cx="88" cy="275" r="5" fill="#64748b"/><text x="104" y="280" fill="#cbd5e1">Hotels</text>
+    <circle cx="88" cy="321" r="5" fill="#64748b"/><text x="104" y="326" fill="#cbd5e1">Trips &amp; SPPD</text>
+    <circle cx="88" cy="367" r="5" fill="#64748b"/><text x="104" y="372" fill="#cbd5e1">Bookings</text>
+    <circle cx="88" cy="413" r="5" fill="#64748b"/><text x="104" y="418" fill="#cbd5e1">Reimburse</text>
+    <circle cx="88" cy="459" r="5" fill="#64748b"/><text x="104" y="464" fill="#cbd5e1">Master data</text>
+    <circle cx="88" cy="505" r="5" fill="#64748b"/><text x="104" y="510" fill="#cbd5e1">Sync &amp; jobs</text>
+  </g>
+
+  <rect x="64" y="742" width="200" height="92" rx="14" fill="#115e59"/>
+  <text x="80" y="770" font-size="12" font-weight="700" fill="#5eead4">SUPPLIER SYNC</text>
+  <text x="80" y="792" font-size="12" fill="#d1fae5">Airlines · airports · rates</text>
+  <text x="80" y="812" font-size="12" fill="#99f6e4">Last refresh 4 min ago ✓</text>
+
+  <!-- Header -->
+  <rect x="280" y="42" width="1272" height="76" fill="#ffffff" opacity="0.85"/>
+  <text x="308" y="88" font-size="22" font-weight="800" fill="#0f172a">Travel Operations Overview</text>
+  <rect x="1016" y="62" width="320" height="36" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <circle cx="1040" cy="80" r="6" fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M1044 85 L1050 91" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <text x="1060" y="85" font-size="13" fill="#94a3b8">Search trip, booking, supplier…</text>
+  <circle cx="1418" cy="80" r="18" fill="#dbeafe"/>
+  <text x="1418" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">AO</text>
+  <text x="1448" y="76" font-size="13" font-weight="700" fill="#0f172a">Admin Ops</text>
+  <text x="1448" y="92" font-size="11" fill="#64748b">Travel desk</text>
+
+  <!-- KPI cards -->
+  <g filter="url(#soft)">
+    <rect x="280" y="142" width="292" height="112" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="304" y="176" font-size="13" fill="#64748b">Active trips</text>
+    <text x="304" y="222" font-size="34" font-weight="800" fill="#0f172a">128</text>
+    <rect x="474" y="188" width="74" height="26" rx="13" fill="#dcfce7"/>
+    <text x="511" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">+12 today</text>
+
+    <rect x="596" y="142" width="292" height="112" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="620" y="176" font-size="13" fill="#64748b">Pending SPPD approval</text>
+    <text x="620" y="222" font-size="34" font-weight="800" fill="#0f766e">34</text>
+    <rect x="786" y="188" width="78" height="26" rx="13" fill="#fef3c7"/>
+    <text x="825" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">8 overdue</text>
+
+    <rect x="912" y="142" width="292" height="112" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="936" y="176" font-size="13" fill="#64748b">Bookings today</text>
+    <text x="936" y="222" font-size="34" font-weight="800" fill="#0f172a">216</text>
+    <rect x="1108" y="188" width="72" height="26" rx="13" fill="#e0f2fe"/>
+    <text x="1144" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#075985">$48.2k</text>
+
+    <rect x="1228" y="142" width="296" height="112" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="1252" y="176" font-size="13" fill="#64748b">Reimburse queue</text>
+    <text x="1252" y="222" font-size="34" font-weight="800" fill="#0f172a">58</text>
+    <rect x="1430" y="188" width="70" height="26" rx="13" fill="#fee2e2"/>
+    <text x="1465" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">5 urgent</text>
+  </g>
+
+  <!-- Flight results -->
+  <rect x="280" y="282" width="796" height="354" rx="16" fill="#ffffff" stroke="#e2e8f0" filter="url(#soft)"/>
+  <text x="304" y="318" font-size="17" font-weight="800" fill="#0f172a">Flight availability · CGK → SUB</text>
+  <text x="1054" y="318" text-anchor="end" font-size="12" fill="#64748b">Policy-matched results</text>
+  <rect x="296" y="338" width="764" height="34" rx="8" fill="#f1f5f9"/>
+  <text x="312" y="360" font-size="11" font-weight="700" fill="#64748b">FLIGHT</text>
+  <text x="514" y="360" font-size="11" font-weight="700" fill="#64748b">ROUTE</text>
+  <text x="680" y="360" font-size="11" font-weight="700" fill="#64748b">DEPART</text>
+  <text x="812" y="360" font-size="11" font-weight="700" fill="#64748b">FARE</text>
+  <text x="960" y="360" font-size="11" font-weight="700" fill="#64748b">POLICY</text>
+
+  <g font-size="13" fill="#0f172a">
+    <line x1="296" y1="392" x2="1060" y2="392" stroke="#eef2f6"/>
+    <text x="312" y="418" font-weight="700">Nusantara Air</text><text x="312" y="436" font-size="11" fill="#64748b">NA-412 · Economy</text>
+    <text x="514" y="426">CGK → SUB</text><text x="680" y="426">07:15</text><text x="812" y="426">IDR 1.28M</text>
+    <rect x="936" y="407" width="76" height="26" rx="13" fill="#dcfce7"/><text x="974" y="425" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Eligible</text>
+
+    <line x1="296" y1="454" x2="1060" y2="454" stroke="#eef2f6"/>
+    <text x="312" y="480" font-weight="700">Garuda Indonesia</text><text x="312" y="498" font-size="11" fill="#64748b">GA-312 · Economy</text>
+    <text x="514" y="488">CGK → SUB</text><text x="680" y="488">09:40</text><text x="812" y="488">IDR 1.64M</text>
+    <rect x="936" y="469" width="76" height="26" rx="13" fill="#dcfce7"/><text x="974" y="487" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Eligible</text>
+
+    <line x1="296" y1="516" x2="1060" y2="516" stroke="#eef2f6"/>
+    <text x="312" y="542" font-weight="700">Citilink</text><text x="312" y="560" font-size="11" fill="#64748b">QG-712 · Economy</text>
+    <text x="514" y="550">CGK → SUB</text><text x="680" y="550">12:20</text><text x="812" y="550">IDR 1.12M</text>
+    <rect x="936" y="531" width="76" height="26" rx="13" fill="#dcfce7"/><text x="974" y="549" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">Eligible</text>
+
+    <line x1="296" y1="578" x2="1060" y2="578" stroke="#eef2f6"/>
+    <text x="312" y="604" font-weight="700">Nusantara Air</text><text x="312" y="620" font-size="11" fill="#64748b">NA-418 · Business</text>
+    <text x="514" y="612">CGK → SUB</text><text x="680" y="612">16:05</text><text x="812" y="612">IDR 2.90M</text>
+    <rect x="936" y="593" width="92" height="26" rx="13" fill="#fee2e2"/><text x="982" y="611" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">Above cap</text>
+  </g>
+
+  <!-- Right column: workflow + chart -->
+  <rect x="1100" y="282" width="424" height="354" rx="16" fill="#ffffff" stroke="#e2e8f0" filter="url(#soft)"/>
+  <text x="1124" y="318" font-size="17" font-weight="800" fill="#0f172a">Booking &amp; approval focus</text>
+
+  <text x="1124" y="364" font-size="12" font-weight="700" fill="#64748b">TRIP / SPPD PIPELINE</text>
+  <rect x="1124" y="378" width="376" height="18" rx="9" fill="#e2e8f0"/>
+  <rect x="1124" y="378" width="138" height="18" rx="9" fill="#0d9488"/>
+  <rect x="1270" y="378" width="106" height="18" rx="9" fill="#38bdf8"/>
+  <rect x="1384" y="378" width="68" height="18" rx="9" fill="#a7f3d0"/>
+  <text x="1124" y="418" font-size="12" fill="#0f766e" font-weight="700">Draft · 34</text>
+  <text x="1270" y="418" font-size="12" fill="#0369a1" font-weight="700">Review · 26</text>
+  <text x="1400" y="418" font-size="12" fill="#166534" font-weight="700">Issued · 68</text>
+
+  <line x1="1124" y1="442" x2="1500" y2="442" stroke="#eef2f6"/>
+
+  <text x="1124" y="472" font-size="12" font-weight="700" fill="#64748b">APPROVAL QUEUE</text>
+  <g font-size="13" fill="#0f172a">
+    <circle cx="1134" cy="500" r="6" fill="#f59e0b"/><text x="1152" y="505">Trayek Surabaya · 2 travelers</text><text x="1478" y="505" text-anchor="end" font-size="11" fill="#b45309" font-weight="700">Review</text>
+    <circle cx="1134" cy="534" r="6" fill="#0d9488"/><text x="1152" y="539">SPPD Bandung · Ceiling check</text><text x="1478" y="539" text-anchor="end" font-size="11" fill="#0f766e" font-weight="700">Ready</text>
+    <circle cx="1134" cy="568" r="6" fill="#38bdf8"/><text x="1152" y="573">Booking Makassar · Refund</text><text x="1478" y="573" text-anchor="end" font-size="11" fill="#0369a1" font-weight="700">Booked</text>
+    <circle cx="1134" cy="602" r="6" fill="#94a3b8"/><text x="1152" y="607">Reimburse Bali · Settlement</text><text x="1478" y="607" text-anchor="end" font-size="11" fill="#64748b" font-weight="700">Queued</text>
+  </g>
+
+  <!-- Bottom panel -->
+  <rect x="280" y="660" width="1244" height="172" rx="16" fill="#ffffff" stroke="#e2e8f0" filter="url(#soft)"/>
+  <text x="304" y="694" font-size="16" font-weight="800" fill="#0f172a">Monthly travel spend · 2026</text>
+  <text x="1498" y="694" text-anchor="end" font-size="12" fill="#64748b">Flight + hotel + reimbursement</text>
+
+  <!-- chart axes and bars -->
+  <line x1="330" y1="790" x2="1060" y2="790" stroke="#cbd5e1"/>
+  <g fill="#e2e8f0" font-size="10">
+    <text x="312" y="686" fill="#94a3b8">2B</text><text x="312" y="738" fill="#94a3b8">1B</text><text x="312" y="793" fill="#94a3b8">0</text>
+    <line x1="330" y1="690" x2="1060" y2="690" stroke="#f1f5f9"/><line x1="330" y1="740" x2="1060" y2="740" stroke="#f1f5f9"/>
+  </g>
+
+  <!-- Bars for Jan to Dec -->
+  <g>
+    <rect x="360" y="734" width="28" height="56" rx="4" fill="#0d9488"/>
+    <rect x="418" y="716" width="28" height="74" rx="4" fill="#0d9488"/>
+    <rect x="476" y="726" width="28" height="64" rx="4" fill="#0d9488"/>
+    <rect x="534" y="702" width="28" height="88" rx="4" fill="#0d9488"/>
+    <rect x="592" y="716" width="28" height="74" rx="4" fill="#0d9488"/>
+    <rect x="650" y="692" width="28" height="98" rx="4" fill="#0d9488"/>
+    <rect x="708" y="706" width="28" height="84" rx="4" fill="#0d9488"/>
+    <rect x="766" y="686" width="28" height="104" rx="4" fill="#0d9488"/>
+    <rect x="824" y="698" width="28" height="92" rx="4" fill="#0d9488"/>
+    <rect x="882" y="680" width="28" height="110" rx="4" fill="#0d9488"/>
+    <rect x="940" y="694" width="28" height="96" rx="4" fill="#0d9488"/>
+    <rect x="998" y="674" width="28" height="116" rx="4" fill="#0d9488"/>
+    <g font-size="10" fill="#94a3b8" text-anchor="middle">
+      <text x="374" y="806">Jan</text><text x="432" y="806">Feb</text><text x="490" y="806">Mar</text><text x="548" y="806">Apr</text>
+      <text x="606" y="806">May</text><text x="664" y="806">Jun</text><text x="722" y="806">Jul</text><text x="780" y="806">Aug</text>
+      <text x="838" y="806">Sep</text><text x="896" y="806">Oct</text><text x="954" y="806">Nov</text><text x="1012" y="806">Dec</text>
+    </g>
+  </g>
+
+  <!-- Stat block right side of bottom -->
+  <line x1="1100" y1="674" x2="1100" y2="812" stroke="#eef2f6"/>
+  <text x="1128" y="704" font-size="12" fill="#64748b">Top route</text>
+  <text x="1128" y="730" font-size="20" font-weight="800" fill="#0f172a">CGK → SUB</text>
+  <text x="1128" y="752" font-size="12" fill="#64748b">96 bookings · 72% policy match</text>
+  <rect x="1128" y="772" width="200" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="1128" y="772" width="144" height="12" rx="6" fill="#0d9488"/>
+  <text x="1352" y="704" font-size="12" fill="#64748b">Supplier sync</text>
+  <text x="1352" y="730" font-size="20" font-weight="800" fill="#0f172a">98.4%</text>
+  <text x="1352" y="752" font-size="12" fill="#64748b">Flights · hotels · master</text>
+  <rect x="1352" y="772" width="146" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="1352" y="772" width="144" height="12" rx="6" fill="#38bdf8"/>
+
+  <!-- watermark/note -->
+  <text x="1528" y="858" text-anchor="end" font-size="12" fill="#94a3b8">Illustrative UI concept · Volvox repository is backend-only (Go REST / GraphQL)</text>
+</svg>

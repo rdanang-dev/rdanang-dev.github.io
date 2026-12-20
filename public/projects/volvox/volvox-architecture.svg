@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e7f5f3"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <text x="72" y="86" font-size="40" font-weight="800" fill="#0f172a">Volvox · Service architecture</text>
+  <text x="72" y="124" font-size="19" fill="#475569">Sanitized view of the Go travel booking and supplier integration platform</text>
+
+  <!-- Client layer -->
+  <rect x="72" y="190" width="250" height="126" rx="18" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="197" y="232" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Client &amp; internal apps</text>
+  <text x="197" y="260" text-anchor="middle" font-size="15" fill="#64748b">GraphQL queries · REST calls ·</text>
+  <text x="197" y="282" text-anchor="middle" font-size="15" fill="#64748b">Hasura / partner integrations</text>
+
+  <!-- Core service -->
+  <rect x="430" y="170" width="736" height="508" rx="26" fill="#ffffff" stroke="#99f6e4" filter="url(#shadow)"/>
+  <rect x="430" y="170" width="736" height="84" rx="26" fill="url(#core)"/>
+  <text x="798" y="222" text-anchor="middle" font-size="27" font-weight="800" fill="#ffffff">Volvox · Go service</text>
+
+  <!-- process boxes -->
+  <rect x="466" y="286" width="154" height="84" rx="14" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="543" y="318" text-anchor="middle" font-size="17" font-weight="700" fill="#155e75">REST API</text>
+  <text x="543" y="344" text-anchor="middle" font-size="13" fill="#0e7490">HTTP endpoints</text>
+
+  <rect x="638" y="286" width="154" height="84" rx="14" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="715" y="318" text-anchor="middle" font-size="17" font-weight="700" fill="#155e75">GraphQL</text>
+  <text x="715" y="344" text-anchor="middle" font-size="13" fill="#0e7490">Query endpoints</text>
+
+  <rect x="810" y="286" width="154" height="84" rx="14" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="887" y="318" text-anchor="middle" font-size="17" font-weight="700" fill="#166534">Subscribers</text>
+  <text x="887" y="344" text-anchor="middle" font-size="13" fill="#15803d">Event streaming</text>
+
+  <rect x="982" y="286" width="150" height="84" rx="14" fill="#fefce8" stroke="#fde047"/>
+  <text x="1057" y="318" text-anchor="middle" font-size="17" font-weight="700" fill="#854d0e">Cron jobs</text>
+  <text x="1057" y="344" text-anchor="middle" font-size="13" fill="#a16207">Scheduled sync</text>
+
+  <text x="466" y="424" font-size="17" font-weight="700" fill="#334155">Domain modules</text>
+  <g font-size="15" fill="#0f172a">
+    <rect x="466" y="446" width="150" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="541" y="478" text-anchor="middle">Flight</text>
+    <rect x="632" y="446" width="150" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="707" y="478" text-anchor="middle">Hotel</text>
+    <rect x="798" y="446" width="154" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="875" y="478" text-anchor="middle">Trip</text>
+    <rect x="968" y="446" width="164" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="1050" y="478" text-anchor="middle">SPPD</text>
+    <rect x="466" y="514" width="150" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="541" y="546" text-anchor="middle">Reimburse</text>
+    <rect x="632" y="514" width="150" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="707" y="546" text-anchor="middle">Master data</text>
+    <rect x="798" y="514" width="154" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="875" y="546" text-anchor="middle">Geography</text>
+    <rect x="968" y="514" width="164" height="52" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/><text x="1050" y="546" text-anchor="middle">Auth &amp; roles</text>
+  </g>
+
+  <text x="466" y="612" font-size="15" fill="#64748b">PostgreSQL read / write · Redis cache · supplier API clients · approval &amp; role rules</text>
+
+  <!-- Data/stores -->
+  <rect x="430" y="720" width="230" height="108" rx="18" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="545" y="760" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">PostgreSQL</text>
+  <text x="545" y="788" text-anchor="middle" font-size="14" fill="#64748b">Travel, booking &amp; master data</text>
+  <text x="545" y="808" text-anchor="middle" font-size="14" fill="#64748b">primary data store</text>
+
+  <rect x="700" y="720" width="200" height="108" rx="18" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="800" y="760" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">Redis</text>
+  <text x="800" y="788" text-anchor="middle" font-size="14" fill="#64748b">Cache &amp;</text>
+  <text x="800" y="808" text-anchor="middle" font-size="14" fill="#64748b">shared state</text>
+
+  <rect x="940" y="720" width="226" height="108" rx="18" fill="#ffffff" stroke="#cbd5e1" filter="url(#shadow)"/>
+  <text x="1053" y="760" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">Supplier APIs</text>
+  <text x="1053" y="788" text-anchor="middle" font-size="14" fill="#64748b">Flight &amp; hotel content</text>
+  <text x="1053" y="808" text-anchor="middle" font-size="14" fill="#64748b">booking &amp; availability</text>
+
+  <!-- arrows -->
+  <path d="M 322 250 C 374 250, 386 230, 430 230" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M 798 678 L 798 720" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M 610 678 C 610 704, 545 690, 545 720" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M 1000 678 C 1000 702, 1053 690, 1053 720" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <text x="1528" y="858" text-anchor="end" font-size="13" fill="#94a3b8">Sanitized architecture overview · no internal hosts or credentials</text>
+</svg>

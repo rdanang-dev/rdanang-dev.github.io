@@ -35,7 +35,6 @@
         "Firebase",
         "React",
         "TailwindCSS",
-        "Swagger",
         "Compodoc",
         "Postman",
         "Nginx"
@@ -58,6 +57,104 @@
         "Postman"
       ],
       "links": "https://www.elroichurch.com/"
+    },
+    {
+      "image": "dcim.svg",
+      "title": "ION DCIM",
+      "desc": "Enterprise data-center infrastructure management platform for multi-site facilities, 3D floor plans, rack capacity, live CCTV, and telemetry.",
+      "backendRole": "Architected a multi-tenant Go API with PostgreSQL/SQLC inventory, Redis-backed authentication and caching, RustFS object storage, and site-scoped RBAC.",
+      "frontendRole": "Built an Astro and Svelte operations console featuring interactive Three.js 3D floor plans, rack/asset management, live WebRTC CCTV feeds, and Chart.js telemetry.",
+      "tags": ["Go", "Astro", "Svelte", "TypeScript", "PostgreSQL", "Redis", "RustFS", "SQLC", "Tailwind CSS", "Three.js", "Chart.js"],
+      "screenshots": [
+        { "title": "Floor 8 · 3D floor plan", "image": "dcim/floor8-3d-user-capture.png" },
+        { "title": "Floor 8 · Selected rack", "image": "dcim/floor8-selected-rack.png" },
+        { "title": "Floor 9 · Live CCTV monitoring", "image": "dcim/floor9-cctv-live-user-capture.png" }
+      ]
+    },
+    {
+      "image": "tmra/tmra-widget.png",
+      "title": "Tmra Widget Engine",
+      "desc": "Embeddable donation widget engine powering third-party charity sites, PWAs, and multi-tenant fundraising campaigns.",
+      "backendRole": "Integrated Hasura GraphQL schemas and multi-tenant campaign configuration for widget embeds.",
+      "frontendRole": "Built embeddable widget-embed, widget-pwa, and Next.js experiences with TypeScript and Tailwind CSS.",
+      "tags": ["TypeScript", "Next.js", "React", "GraphQL", "Hasura", "PWA", "Yarn Workspaces"],
+      "screenshots": [
+        { "title": "Quick donation widget", "image": "tmra/tmra-widget.png" },
+        { "title": "Zakat calculator widget", "image": "tmra/tmra-widget-zakat.png" }
+      ]
+    },
+    {
+      "image": "tmra/tmra-tender.png",
+      "title": "Tmra Tender (Raise)",
+      "desc": "Grants, proposals, and tender management backend service for charity organizations and institutional donors.",
+      "backendRole": "Developed NestJS API modules for accounts, authentication, cluster role-based access control, and tender workflows.",
+      "tags": ["NestJS", "TypeScript", "PostgreSQL", "RBAC", "REST API", "Jest"],
+      "screenshots": [
+        { "title": "Sign in · Tender portal", "image": "tmra/tmra-tender.png" },
+        { "title": "Admin dashboard", "image": "tmra/tmra-tender-admin.png" },
+        { "title": "Transaction progression", "image": "tmra/tmra-tender-transaction-progression.png" },
+        { "title": "Tracks budget", "image": "tmra/tmra-tender-tracks-budget.png" }
+      ]
+    },
+    {
+      "image": "tmra/tmra-platform.png",
+      "title": "Tmra Fundraising Platform",
+      "desc": "Multi-app charity and fundraising platform including Giving Sadakoh, Ommar, and Caring web applications.",
+      "frontendRole": "Built and maintained Next.js charity storefronts, campaign pages, and shared UI packages in a monorepo.",
+      "devopsRole": "Managed staged CI/CD promotion pipelines across dev, staging, and production branches.",
+      "tags": ["Next.js", "TypeScript", "React", "GraphQL", "Yarn Workspaces", "CI/CD"],
+      "screenshots": [
+        { "title": "Tmra · Home", "image": "tmra/tmra-platform.png" },
+        { "title": "Tmra · Zakat calculator", "image": "tmra/tmra-platform-zakat.png" }
+      ]
+    },
+    {
+      "image": "ommar/ommar-home.png",
+      "title": "Ommar",
+      "desc": "Charity and fundraising storefront for browsing vetted projects, campaigns, marketplace items, vendors, and Zakat-giving tools.",
+      "backendRole": "Contributed to the NestJS Ommar worker API covering public project, campaign, marketplace item, and vendor endpoints backed by PostgreSQL and Prisma.",
+      "frontendRole": "Built and maintained Next.js pages for projects, campaigns, marketplace, vendor directory, and the Zakat calculator using React Query and MUI.",
+      "tags": ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "React Query", "MUI", "REST API"],
+      "screenshots": [
+        { "title": "Ommar · Home", "image": "ommar/ommar-home.png" },
+        { "title": "Ommar · Projects", "image": "ommar/ommar-projects.png" },
+        { "title": "Ommar · Campaigns", "image": "ommar/ommar-campaigns.png" },
+        { "title": "Ommar · Marketplace", "image": "ommar/ommar-marketplace.png" },
+        { "title": "Ommar · Vendors", "image": "ommar/ommar-vendors.png" },
+        { "title": "Ommar · Zakat calculator", "image": "ommar/ommar-zakat-calculator.png" }
+      ]
+    },
+    {
+      "image": "volvox/volvox-architecture.svg",
+      "title": "Volvox",
+      "desc": "Travel booking and supplier integration service covering flights, hotels, trips, SPPD, reimbursements, geography, and master data.",
+      "backendRole": "Worked on the Go service domain modules and delivery layers for flight, hotel, trip, SPPD, and reimburse workflows, backed by PostgreSQL and Redis.",
+      "devopsRole": "Supported REST, GraphQL, subscriber, and scheduled-job processes along with deployment configuration and observability setup.",
+      "tags": ["Go", "PostgreSQL", "Redis", "GraphQL", "REST API", "Supplier Integrations", "Scheduled Jobs", "Microservices"],
+      "screenshots": [
+        { "title": "Volvox · Architecture overview", "image": "volvox/volvox-architecture.svg" },
+        { "title": "Volvox · Workflows and synchronization", "image": "volvox/volvox-workflows.svg" },
+        { "title": "Volvox · Illustrative operations console (concept UI)", "image": "volvox/volvox-illustration.svg" }
+      ]
+    },
+    {
+      "image": "newvc/newvc-login.png",
+      "title": "NewVC (Virtual Cubicle)",
+      "desc": "Enterprise virtual cubicle and project transaction platform for PLN Enjiniring covering projects, charge codes, budgeting, contracts, timesheets, expenses, and reporting.",
+      "backendRole": "Built and maintained Spring Boot master and transaction APIs with PostgreSQL, Redis, JWT security, Swagger documentation, and document-generation workflows.",
+      "frontendRole": "Developed the Vue 3 and Vite frontend covering dashboards, charge codes, RKP/RKAP planning, procurement, project tracking, and administration modules.",
+      "devopsRole": "Worked on the Go synchronization service and deployment scripts supporting data integration and production operations.",
+      "tags": ["Vue 3", "Vite", "Spring Boot", "Java 21", "Go", "TypeScript", "PostgreSQL", "Redis", "Tailwind CSS", "Swagger"],
+      "screenshots": [
+        { "title": "Virtual Cubicle · Sign in", "image": "newvc/newvc-login.png" },
+        { "title": "Virtual Cubicle · Dashboard summary", "image": "newvc/newvc-dashboard-summary.png" },
+        { "title": "Virtual Cubicle · Dashboard pemasaran", "image": "newvc/newvc-dashboard-pemasaran.png" },
+        { "title": "Virtual Cubicle · Dashboard enjiniring", "image": "newvc/newvc-dashboard-enjiniring.png" },
+        { "title": "Virtual Cubicle · Dashboard cash flow", "image": "newvc/newvc-dashboard-cashflow.png" },
+        { "title": "Virtual Cubicle · Daftar charge code", "image": "newvc/newvc-charge-code.png" },
+        { "title": "Virtual Cubicle · Daftar progress proyek", "image": "newvc/newvc-progress-proyek.png" },
+        { "title": "Virtual Cubicle · Daftar kontrak", "image": "newvc/newvc-kontrak.png" }
+      ]
     }
   ]
 }

@@ -57,7 +57,7 @@ const Navbar = ({ activeSection, setActiveSection }: NavbarProps) => {
 
       {/* Mobile Bottom Navbar */}
       <nav className="md:hidden fixed bottom-0 left-0 w-full z-50 bg-background border-t border-border pb-safe">
-        <div className="grid grid-cols-4 h-16">
+        <div className="grid grid-cols-5 h-16">
           {navItems.map((item) => (
             <button
               key={item.id}

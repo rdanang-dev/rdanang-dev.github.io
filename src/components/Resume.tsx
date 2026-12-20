@@ -16,6 +16,17 @@ const Resume = () => {
 
   const experience = [
     {
+      company: "ION Network",
+      role: "Senior Software Engineer [On-site · Contract]",
+      period: "August 2026 - December 2026",
+      projects: [
+        "Living (Smart Property, Community Marketplace & IoT Ecosystem)",
+        "DCIM (Data Center Infrastructure Management, Customer Portal & NOC)"
+      ],
+      stack: "Golang, Svelte, Flutter, PostgreSQL, WebSocket, Xendit, Docker, JWT/PBAC.",
+      responsibilities: "Architected and delivered backend & full-stack systems: automated Xendit payment/payout engine (QRIS, VA, disbursements) with recurring billing, community marketplace with seller KYC & digital wallets, DCIM customer portal, NOC alerts & PDU telemetry APIs, stateless JWT/PBAC auth, and real-time WebSocket/push notifications."
+    },
+    {
       company: "PLN Icon Plus",
       role: "Middle Software Engineer [Hybrid]",
       period: "March 2025 - December 2025",

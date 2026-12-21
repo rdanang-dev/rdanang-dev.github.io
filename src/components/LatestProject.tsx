@@ -15,7 +15,7 @@ interface Project {
   demo?: string;
   frontend?: string;
   backend?: string;
-  screenshots?: { title: string; image: string }[];
+  screenshots?: { title: string; image: string; aspect?: string }[];
 }
 
 const ProjectCarousel = ({ title, screenshots }: { title: string; screenshots: NonNullable<Project['screenshots']> }) => {
@@ -75,6 +75,7 @@ const ProjectCarousel = ({ title, screenshots }: { title: string; screenshots: N
         onClick={() => setLightboxOpen(true)}
         aria-label={`View larger screenshot: ${screenshot.title}`}
         className="relative aspect-[16/9] w-full cursor-zoom-in overflow-hidden rounded-xl border border-border bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+        style={screenshot.aspect ? { aspectRatio: screenshot.aspect } : undefined}
       >
         <img src={`/projects/${screenshot.image}`} alt={screenshot.title} className="h-full w-full object-contain" />
       </button>

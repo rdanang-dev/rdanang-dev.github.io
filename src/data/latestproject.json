@@ -66,9 +66,7 @@
       "frontendRole": "Built an Astro and Svelte operations console featuring interactive Three.js 3D floor plans, rack/asset management, live WebRTC CCTV feeds, and Chart.js telemetry.",
       "tags": ["Go", "Astro", "Svelte", "TypeScript", "PostgreSQL", "Redis", "RustFS", "SQLC", "Tailwind CSS", "Three.js", "Chart.js"],
       "screenshots": [
-        { "title": "Floor 8 · 3D floor plan", "image": "dcim/floor8-3d-user-capture.png" },
-        { "title": "Floor 8 · Selected rack", "image": "dcim/floor8-selected-rack.png" },
-        { "title": "Floor 9 · Live CCTV monitoring", "image": "dcim/floor9-cctv-live-user-capture.png" }
+        { "title": "Live demo · 3D floor plan, telemetry & CCTV", "image": "dcim/dcim-demo.gif", "aspect": "16/10" }
       ]
     },
     {
